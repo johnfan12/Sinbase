@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sinbase"
+version = "0.1.0"
+description = "A sine-based synthetic dataset generator with localized additive perturbations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["matplotlib>=3.7", "numpy>=1.24"]
+
+[project.scripts]
+sinbase-generate = "sinbase.cli:main"
+sinbase-visualize = "sinbase.visualize:main"
+
+[tool.setuptools.packages.find]
+include = ["sinbase*"]
